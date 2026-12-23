@@ -1,20 +1,17 @@
 <div align="center">
 
 ```text
-       █████  ███                         █████        ███ 
-      ░░███  ░░░                         ░░███        ░░░  
-       ░███  ████  ████████    ███████    ░███        ████ 
-       ░███ ░░███ ░░███░░███  ███░░███    ░███       ░░███ 
-       ░███  ░███  ░███ ░███ ░███ ░███    ░███        ░███ 
- ███   ░███  ░███  ░███ ░███ ░███ ░███    ░███      █ ░███ 
-░░████████   █████ ████ █████░░███████    ███████████ █████
- ░░░░░░░░   ░░░░░ ░░░░ ░░░░░  ░░░░░███   ░░░░░░░░░░░ ░░░░░ 
-                              ███ ░███                     
-                             ░░██████                      
-                              ░░░░░░                       
+   █████████                                  █████        ███ 
+  ███░░░░░███                                ░░███        ░░░  
+ ███     ░░░   ██████  ████████    ██████     ░███        ████ 
+░███          ███░░███░░███░░███  ███░░███    ░███       ░░███ 
+░███    █████░███████  ░███ ░███ ░███████     ░███        ░███ 
+░░███  ░░███ ░███░░░   ░███ ░███ ░███░░░      ░███      █ ░███ 
+ ░░█████████ ░░██████  ████ █████░░██████     ███████████ █████
+  ░░░░░░░░░   ░░░░░░  ░░░░ ░░░░░  ░░░░░░     ░░░░░░░░░░░ ░░░░░ 
 ```
 
-### **Jing Li**
+### **Gene Li**
 
 **AI & Full-Stack Engineer**
 
@@ -26,7 +23,7 @@
 
 ## `about.md`
 
-I'm **Jing Li**, an **AI & Full-Stack Engineer** currently working at **TAL Education Group**.
+I'm **Gene Li**, an **AI & Full-Stack Engineer** currently working at **TAL Education Group**.
 
 I'm a Computer Science graduate from **Shanxi University** and **SXU-HPC**, where the team placed **3rd at IndySCC 24**.
 
@@ -41,7 +38,7 @@ I care less about collecting frameworks and more about understanding **how the w
 ## `profile.yaml`
 
 ```yaml
-name: Jing Li
+name: Gene Li
 username: stepbystepcode
 role: AI & Full-Stack Engineer
 
